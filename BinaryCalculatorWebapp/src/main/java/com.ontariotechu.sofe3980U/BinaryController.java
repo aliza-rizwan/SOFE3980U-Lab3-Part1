@@ -31,11 +31,11 @@ public class BinaryController {
 				model.addAttribute("result", Binary.add(number1,number2).getValue());
 				return "result";
 
-			case "AND":
+			case "&":
 				model.addAttribute("result", Binary.and(number1,number2).getValue());
 				return "result";
 
-			case "OR":
+			case "|":
 				model.addAttribute("result", Binary.or(number1,number2).getValue());
 				return "result";
 
